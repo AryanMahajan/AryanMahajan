@@ -1,3 +1,1 @@
 - 👋 Hi, I’m @AryanMahajan
-- 👀 I’m a Tech Enthusiast
-- 🌱 I’m currently learning Machine Learning (Reinforcement Learning)(ml-agents with unity and c#)
