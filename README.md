@@ -1,1 +1,1 @@
-- 👋 Hi, I’m @AryanMahajan
+- 👋 Hi, I’m @AryanMahajan, a tech enthusiast. 
