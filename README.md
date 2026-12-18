@@ -1,1 +1,2 @@
 - 👋 Hi, I’m @AryanMahajan
+- currently learning about ontology
